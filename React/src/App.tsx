@@ -1,7 +1,7 @@
 import { useCallback, useState } from 'react';
 import './App.css';
 import 'devextreme/dist/css/dx.common.css';
-import 'devextreme/dist/css/dx.material.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 
 import TabPanel, { Item } from 'devextreme-react/tab-panel';
 import SpeedDialAction from 'devextreme-react/speed-dial-action';
