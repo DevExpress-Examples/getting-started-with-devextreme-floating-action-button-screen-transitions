@@ -1,8 +1,9 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import notify from 'devextreme/ui/notify';
 import config from 'devextreme/core/config';
 import { GlobalConfig } from 'devextreme/common';
-import { DxTabPanelTypes } from 'devextreme-angular/ui/tab-panel';
+import { DxTabPanelModule, DxSpeedDialActionModule } from 'devextreme-angular';
+import type { DxTabPanelTypes } from 'devextreme-angular/ui/tab-panel';
 import { Properties as ToastProperties } from 'devextreme/ui/toast';
 
 const globalConfig: GlobalConfig = {
@@ -19,14 +20,11 @@ const globalConfig: GlobalConfig = {
 
 config(globalConfig);
 
-import { DxTabPanelModule } from 'devextreme-angular/ui/tab-panel';
-import { DxSpeedDialActionModule } from 'devextreme-angular/ui/speed-dial-action';
 
 @Component({
     selector: 'app-root',
     imports: [DxTabPanelModule, DxSpeedDialActionModule],
     templateUrl: './app.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
